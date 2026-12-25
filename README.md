@@ -1,6 +1,12 @@
 # my portfolio
+My FIRST website made with html and tailwind css.
+To use tailwind, I've used <script> to paste the file allowing me to support tailwind css on vscode.
 
-Built my own website using html and tailwind (I may try more things)
+Using the <title> tag, I've used it to name the browser window when the website is opened.
 
-I have built a website to practice my html coding. I wanted to learn more css but found tailwind accidentally (this has been very nice, it is quite compact compared to mny lines of regular css)
-There is a link to hack club at the bottom of my page. I have deliberately used yellow on black because it is high contrast and I don't know how to program different colour modes yet (I may update this in the future). I put some art I did on my phone onto the website, and repositioned it as well using tailwind. 
+Tailwind css relies on me using the class element to add styling elements, as opposed to using {} and <style> to utilise styling.
+
+On the body, bg-black makes the background of my website black. p-5 allows me to control the padding on all sides of the body.
+
+
+Images were made using sketchbook and imported into github.
