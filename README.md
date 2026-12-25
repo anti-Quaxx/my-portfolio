@@ -21,6 +21,6 @@ I have repeated these customisations on my link.
 To size my images, I have used w (defines the width, the number after defines magnitude) and h (defines the height, number after defines magnitude).
 To position my images, I have used relative left (doesn't move the images left, increases the distance the image is from the left hand side of the screen) and bottom (increases distance image is from bottom of the page, so the image raises)
 
+At the bottom of my page, tere is a link that takes a user to hack club when linked.
 
-
-Images were made using sketchbook and imported into github.
+Images were made using sketchbook and imported into github (hence why they have long links).
